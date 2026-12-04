@@ -51,6 +51,24 @@ https://x.com/mattpocockuk/status/2111708560715292675
 - Update it when an edit changes the meaning. No emojis, no attribution.
 ```
 
+## SaaS
+
+```
+/goal Give new users free trial access to our SaaS through our MCP App in ChatGPT and Claude, so they see value in the chat and some upgrade to paid.
+
+First, write a one-page proposal and stop for approval:
+- Success metric: first value in the first chat; trial-to-paid rate within 14 days.
+- Access: no account, or OAuth sign-in from the chat; the fewest steps.
+- Trial limits: tool calls, data and days; what the user sees at the limit.
+- Cost and abuse: cost cap per user and in total; automated calls and repeat trial accounts.
+- Upgrade: where the user pays, and that their work is kept.
+- Host rules: what ChatGPT and Claude allow for sign-in, payments and content.
+- Rollout: cap, kill switch, week-1 metrics.
+- Open questions, each with a recommended answer.
+
+Done when: the proposal is approved and its changes ship behind a switch we can turn off.
+```
+
 ## Loops
 
 - https://www.cerebras.ai/blog/never-loop-without-verifiers
