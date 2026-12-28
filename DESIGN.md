@@ -47,3 +47,5 @@
 - https://github.com/Nutlope/hallmark
 - https://github.com/pbakaus/impeccable
 - https://github.com/emilkowalski/skills
+- https://shoogle.dev/mcp/shoogle-skills
+- https://github.com/mobbin/skills
